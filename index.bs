@@ -819,7 +819,7 @@ The [Payment Request API](https://www.w3.org/TR/payment-request/)'s
 when called,
 allows User Agents <q cite="https://www.w3.org/TR/payment-request/#show-method">to act
 as if the user had immediately
-[aborted the payment request](https://www.w3.org/TR/payment-request/#dfn-user-aborts-the-payment-request)</q>.
+[aborted the payment request](https://www.w3.org/TR/payment-request/#dfn-user-aborts-the-payment-request-algorithm)</q>.
 
 This enables User Agents to automatically abort payment requests
 in private browsing mode
