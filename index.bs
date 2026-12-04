@@ -4526,46 +4526,46 @@ The TAG would like to thank
 Adrian Hope-Bailie,
 Alan Stearns,
 Aleksandar Totic,
-Alex Russell,
-Alice Boxhall,
+<!-- Alex Russell, (TAG member) -->
+<!-- Alice Boxhall, (TAG member) -->
 Andreas Stöckel,
-Andrew Betts,
-Anne van Kesteren,
+<!-- Andrew Betts, (TAG member) -->
+<!-- Anne van Kesteren, (TAG member) -->
 Benjamin C. Wiley Sittler,
 Boris Zbarsky,
-Brian Kardell,
+<!-- Brian Kardell, (TAG member) -->
 Charles McCathieNevile,
 Chris Wilson,
-Dan Connolly,
-<!-- Daniel Appelquist, (current TAG member) -->
+<!-- Dan Connolly, (TAG member) -->
+<!-- Daniel Appelquist, (TAG member) -->
 Daniel Ehrenberg,
 Daniel Murphy,
-David Baron,
-Domenic Denicola,
+<!-- David Baron, (TAG member) -->
+<!-- Domenic Denicola, (TAG member) -->
 Eiji Kitamura,
 Eric Shepherd,
 Ethan Resnick,
 fantasai,
 François Daoust,
-<!-- Hadley Beeman, (current TAG member) -->
+<!-- Hadley Beeman, (TAG member) -->
 Henri Sivonen,
 HE Shi-Jun,
 Ian Hickson,
 Irene Knapp,
 Jake Archibald,
-Jeffrey Yasskin,
+<!-- Jeffrey Yasskin, (TAG member) -->
 Jeremy Roman,
 Jirka Kosek,
-Kenneth Rohde Christiansen,
+<!-- Kenneth Rohde Christiansen, (TAG member) -->
 Kevin Marks,
 Lachlan Hunt,
 Léonie Watson,
 L. Le Meur,
-Lukasz Olejnik,
+<!-- Lukasz Olejnik, (TAG member) -->
 Maciej Stachowiak,
-Marcos Cáceres,
-Mark Nottingham,
-Martin Thomson,
+<!-- Marcos Cáceres, (TAG member) -->
+<!-- Mark Nottingham, (TAG member) -->
+<!-- Martin Thomson, (TAG member) -->
 Matt Giuca,
 Matt Wolenetz,
 Michael[tm] Smith,
@@ -4576,29 +4576,29 @@ Nik Thierry,
 Ojan Vafai,
 Olli Pettay,
 Pete Snyder,
-<!-- Peter Linss, (current TAG member) -->
+<!-- Peter Linss, (TAG member) -->
 Philip Jägenstedt,
 Philip Taylor,
 Reilly Grant,
 Richard Ishida,
 Rick Byers,
-Rossen Atanassov,
+<!-- Rossen Atanassov, (TAG member) -->
 Ryan Sleevi,
-Sangwhan Moon,
-Sergey Konstantinov,
+<!-- Sangwhan Moon, (TAG member) -->
+<!-- Sergey Konstantinov, (TAG member) -->
 Stefan Zager,
 Stephen Stewart,
 Steven Faulkner,
 Surma,
 Tab Atkins-Bittner,
 Tantek Çelik,
-<!-- Theresa O'Connor, (current TAG member) -->
-<!-- Tim Berners-Lee, (current TAG member) -->
+<!-- Theresa O'Connor, (TAG member) -->
+<!-- Tim Berners-Lee, (TAG member) -->
 Tobie Langel,
-Travis Leithead,
+<!-- Travis Leithead, (TAG member) -->
 and
 Yoav Weiss
-<!-- Yves Lafon (current TAG member) -->
+<!-- Yves Lafon (TAG member) -->
 for their contributions to this & the [HTML Design Principles](https://www.w3.org/TR/html-design-principles/) document which preceded it.
 
 Special thanks to
