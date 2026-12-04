@@ -8,6 +8,7 @@ Level: none
 TR: https://www.w3.org/TR/design-principles/
 ED: https://w3ctag.github.io/design-principles/
 Issue Tracking: GitHub https://github.com/w3ctag/design-principles/issues/
+Editor: Brian Kardell, w3cid 50653, Igalia https://igalia.com
 Editor: Jeffrey Yasskin, w3cid 72192, Google https://www.google.com/
 Former Editor: Martin Thomson, w3cid 68503, Mozilla https://www.mozilla.org/, https://lowentropy.net/
 Former Editor: Lea Verou, Invited Expert, https://lea.verou.me, w3cid 52258
