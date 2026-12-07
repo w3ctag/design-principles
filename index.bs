@@ -63,7 +63,7 @@ Many examples point to existing features that seem to violate a principle.  Thes
 
 Note that existing features are not changed to fit these principles when doing so would break the web.  
 
-If you find anything which you believe does not live up to our current standards, we welcome issues and patches.
+If you find a part of this document which you believe does not live up to our current standards, we welcome issues and patches.
 
 <h2 id="basic-principles">Principles behind design of Web APIs</h2>
 
