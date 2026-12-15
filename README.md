@@ -14,7 +14,7 @@ With those dependencies, simply invoke `make` to build the document.
 
 Contributions are welcome to anyone who follows [our code of conduct](https://www.w3.org/Consortium/cepc/).
 
-When proposing new principles or updating existing ones, please take the [criteria](#criteria) into consideration.
+When proposing new principles or updating existing ones, please take the [criteria](#criteria) into consideration, and try to follow the [TAG's style guide](https://github.com/w3ctag/process/blob/main/style-guide.md).
 The editors will merge PRs after they have TAG consensus and will attempt to document that consensus
 by linking to the meeting minutes. If you notice a change that seems to have been merged without
 consensus, please comment on its PR or file an issue, and we'll either quickly find better evidence
