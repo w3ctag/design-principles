@@ -56,7 +56,7 @@ urlPrefix: https://www.rfc-editor.org/rfc/rfc9110.html; spec: rfc9110
     }
 </style>
 
-<h2 id="how-to-read">How to read this document</h2>
+<h2 id="how-to-read" class="no-num">How to read this document</h2>
 This document is a collection of linkable principles rather than a linear guide intended to be read start to finish.  Because many people will arrive to this document via a link to a specific principle, to the extent possible each principle is written to make sense on its own.
 
 These principles reflect the TAG's current consensus, but they can change as the platform and our understanding change.
