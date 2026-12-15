@@ -4526,48 +4526,55 @@ The TAG would like to thank
 Adrian Hope-Bailie,
 Alan Stearns,
 Aleksandar Totic,
-<!-- Alex Russell, (TAG member) -->
-<!-- Alice Boxhall, (TAG member) -->
+Alex Russell (TAG member),
+Alice Boxhall (TAG member),
 Andreas Stöckel,
-<!-- Andrew Betts, (TAG member) -->
-<!-- Anne van Kesteren, (TAG member) -->
+Andrew Betts (TAG member),
+Anne van Kesteren (TAG member),
+Amy Guy (TAG member),
 Benjamin C. Wiley Sittler,
 Boris Zbarsky,
-<!-- Brian Kardell, (TAG member) -->
+Brian Kardell (TAG member),
 Charles McCathieNevile,
 Chris Wilson,
-<!-- Dan Connolly, (TAG member) -->
-<!-- Daniel Appelquist, (TAG member) -->
+Christian Liebel (TAG member),
+Dan Connolly (TAG member),
+Daniel Appelquist (TAG member),
 Daniel Ehrenberg,
 Daniel Murphy,
-<!-- David Baron, (TAG member) -->
-<!-- Domenic Denicola, (TAG member) -->
+David Baron (TAG member),
+Domenic Denicola (TAG member), 
 Eiji Kitamura,
 Eric Shepherd,
 Ethan Resnick,
 fantasai,
 François Daoust,
-<!-- Hadley Beeman, (TAG member) -->
-Henri Sivonen,
+Hadley Beeman (TAG member),
 HE Shi-Jun,
+Heather Flanagan (TAG member),
+Henri Sivonen,
 Ian Hickson,
 Irene Knapp,
 Jake Archibald,
-<!-- Jeffrey Yasskin, (TAG member) -->
+Jeffrey Yasskin (TAG member),
 Jeremy Roman,
 Jirka Kosek,
-<!-- Kenneth Rohde Christiansen, (TAG member) -->
+Kenneth Rohde Christiansen (TAG member),
 Kevin Marks,
-Lachlan Hunt,
-Léonie Watson,
 L. Le Meur,
-<!-- Lukasz Olejnik, (TAG member) -->
+Lachlan Hunt,
+Lea Verou (TAG member),
+Léonie Watson,
+Lola Odelola (TAG member),
+Lukasz Olejnik (TAG member),
 Maciej Stachowiak,
-<!-- Marcos Cáceres, (TAG member) -->
-<!-- Mark Nottingham, (TAG member) -->
-<!-- Martin Thomson, (TAG member) -->
+Marcos Cáceres (TAG member),
+Mark Nottingham (TAG member),
+Martin Thomson (TAG member),
 Matt Giuca,
 Matt Wolenetz,
+Matthew Atkinson (TAG member),
+Max (Dapeng) Liu (TAG member),
 Michael[tm] Smith,
 Mike West,
 Nick Doty,
@@ -4576,29 +4583,33 @@ Nik Thierry,
 Ojan Vafai,
 Olli Pettay,
 Pete Snyder,
-<!-- Peter Linss, (TAG member) -->
+Peter Linss (TAG member),
 Philip Jägenstedt,
 Philip Taylor,
 Reilly Grant,
 Richard Ishida,
 Rick Byers,
-<!-- Rossen Atanassov, (TAG member) -->
+Rossen Atanassov (TAG member),
 Ryan Sleevi,
-<!-- Sangwhan Moon, (TAG member) -->
-<!-- Sergey Konstantinov, (TAG member) -->
+Sangwhan Moon (TAG member),
+Sarven Capadisli (TAG member),
+Sen Yu (TAG member),
+Sergey Konstantinov (TAG member),
 Stefan Zager,
 Stephen Stewart,
 Steven Faulkner,
 Surma,
 Tab Atkins-Bittner,
 Tantek Çelik,
-<!-- Theresa O'Connor, (TAG member) -->
-<!-- Tim Berners-Lee, (TAG member) -->
+Theresa O'Connor (TAG member),
+Tim Berners-Lee (TAG member),
 Tobie Langel,
-<!-- Travis Leithead, (TAG member) -->
+Travis Leithead (TAG member),
+Tristan Nitot (TAG member),
+Xiaocheng Hu (TAG member),
+Yoav Weiss,
 and
-Yoav Weiss
-<!-- Yves Lafon (TAG member) -->
+Yves Lafon (TAG member)
 for their contributions to this & the [HTML Design Principles](https://www.w3.org/TR/html-design-principles/) document which preceded it.
 
 Special thanks to
