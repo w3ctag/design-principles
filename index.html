@@ -8,7 +8,7 @@
   <meta content="Bikeshed version e0b165ae4, updated Mon Nov 2 15:16:49 2026 -0800" name="generator">
   <link href="https://www.w3.org/TR/design-principles/" rel="canonical">
   <link href="https://www.w3.org/2008/site/images/favicon.ico" rel="icon">
-  <meta content="abe5d423af1a21624d6431a5fc35992e4ab5fae4" name="revision">
+  <meta content="e00f9b2c9567012c793cc3066e7fcee53a77e763" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -744,7 +744,7 @@ c-[il] { color: #000000 } /* Literal.Number.Integer.Long */
 </p>
    <h1 class="no-ref p-name" id="title">Web Platform Design Principles</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#ED">Editor’s Draft</a>,
-    <time class="dt-updated" datetime="2026-12-12">12 December 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-16">16 December 2026</time></p>
    <details open>
     <summary>More details about this document</summary>
     <div data-fill-with="spec-metadata">
@@ -819,6 +819,7 @@ c-[il] { color: #000000 } /* Literal.Number.Integer.Long */
   <nav data-fill-with="table-of-contents" id="toc">
    <h2 class="no-num no-ref no-toc" id="contents">Table of Contents</h2>
    <ol class="toc">
+    <li><a href="#how-to-read"><span class="secno"></span> <span class="content">How to read this document</span></a>
     <li>
      <a href="#basic-principles"><span class="secno">1</span> <span class="content">Principles behind design of Web APIs</span></a>
      <ol class="toc">
@@ -1005,6 +1006,15 @@ c-[il] { color: #000000 } /* Literal.Number.Integer.Long */
    </ol>
   </nav>
   <main>
+   <h2 class="heading no-num settled" id="how-to-read"><span class="content">How to read this document</span></h2>
+   
+This document is a collection of linkable principles rather than a linear guide intended to be read start to finish.  Because many people will arrive to this document via a link to a specific principle, to the extent possible each principle is written to make sense on its own.
+
+
+   <p>These principles reflect the TAG’s current consensus, but they can change as the platform and our understanding change.</p>
+   <p>Where examples point to existing features that seem to violate a principle, they should not be understood as judgments of the original decisions.  Those choices were often made by different people, operating under different constraints, at a different time in history where that may well have seemed like the better choice.  Where original reasons might help shed light or explain the principle, examples make an effort to provide it.</p>
+   <p>Note that existing features are not changed to fit these principles when doing so would break the web.</p>
+   <p>If you find a part of this document which you believe does not live up to our current standards, we welcome issues and patches.</p>
    <h2 class="heading settled" data-level="1" id="basic-principles"><span class="secno">1. </span><span class="content">Principles behind design of Web APIs</span><a class="self-link" href="#basic-principles"></a></h2>
    <p>The Design Principles are directly informed by the ethical framework
 set out in the Ethical Web Principles <a data-link-type="biblio" href="#biblio-ethical-web-principles" title="Ethical Web Principles">[ethical-web-principles]</a>.
