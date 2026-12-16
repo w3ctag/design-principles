@@ -56,6 +56,17 @@ urlPrefix: https://www.rfc-editor.org/rfc/rfc9110.html; spec: rfc9110
     }
 </style>
 
+<h2 id="how-to-read" class="no-num">How to read this document</h2>
+This document is a collection of linkable principles rather than a linear guide intended to be read start to finish.  Because many people will arrive to this document via a link to a specific principle, to the extent possible each principle is written to make sense on its own.
+
+These principles reflect the TAG's current consensus, but they can change as the platform and our understanding change.
+
+Where examples point to existing features that seem to violate a principle, they should not be understood as judgments of the original decisions.  Those choices were often made by different people, operating under different constraints, at a different time in history where that may well have seemed like the better choice.  Where original reasons might help shed light or explain the principle, examples make an effort to provide it.
+
+Note that existing features are not changed to fit these principles when doing so would break the web.  
+
+If you find a part of this document which you believe does not live up to our current standards, we welcome issues and patches.
+
 <h2 id="basic-principles">Principles behind design of Web APIs</h2>
 
 The Design Principles are directly informed by the ethical framework
