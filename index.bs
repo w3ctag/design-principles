@@ -63,7 +63,7 @@ These principles reflect the TAG's current consensus, but they can change as the
 
 Where examples point to existing features that seem to violate a principle, they should not be understood as judgments of the original decisions.  Those choices were often made by different people, operating under different constraints, at a different time in history where that may well have seemed like the better choice.  Where original reasons might help shed light or explain the principle, examples make an effort to provide it.
 
-Note that existing features are not changed to fit these principles when doing so would break the web.  
+Note that existing features are not changed to fit these principles when doing so would break the web.
 
 If you find a part of this document which you believe does not live up to our current standards, we welcome issues and patches.
 
@@ -648,7 +648,7 @@ Authors shouldn't need to write different code to handle each scenario.
 That way, even if an author only knows or cares about one scenario,
 the code will handle all of them.
 
-<p class="note">
+<div class="note">
 When a feature is available but isn't feasible to use
 because a required device isn't present,
 it's better to expose that the feature is available
@@ -658,7 +658,7 @@ from the feature not being available,
 for example by suggesting the user connect or enable the device.
 
 See [[#device-enumeration]].
-</p>
+</div>
 
 Authors should always be able to detect a feature from JavaScript,
 and in some cases the feature should also be detectable
@@ -3589,7 +3589,7 @@ but it couldn't be adopted for HTML because
 it uses the part of the fragment that is reserved for authors.
 
 [[SVG2#SVGFragmentIdentifiersDefinitions|SVG Fragment Identifiers]]
-and [[media-frags inline]] 
+and [[media-frags inline]]
 add structured information in the part of the fragment that is reserved for authors.
 This hasn't caused problems in practice because
 authors generally don't run scripts inside the relevant MIME types.
@@ -4554,7 +4554,7 @@ Daniel Appelquist,
 Daniel Ehrenberg,
 Daniel Murphy,
 David Baron,
-Domenic Denicola, 
+Domenic Denicola,
 Eiji Kitamura,
 Eric Shepherd,
 Ethan Resnick,
