@@ -403,7 +403,7 @@ to break some existing content
 in order to improve the experience for a large number of web users.
 Breakage is more likely to be acceptable if:
 
-* Only a tiny amount of existing content depend on the feature or behavior.
+* Only a tiny amount of existing content depends on the feature or behavior.
 * Only a tiny number of people see that content.
 * The content appears only in test cases or examples.
 * The content is already broken in some widely-used user agents,
@@ -822,7 +822,7 @@ websites should not be able to detect that private browsing mode is engaged.
 <div class="example">
 User Agents which support [IndexedDB](https://www.w3.org/TR/IndexedDB/)
 should not disable it in private browsing mode,
-because that would reveal that private browsing mode is engaged
+because that would reveal that private browsing mode is engaged.
 </div>
 
 <div class="example">
@@ -1098,7 +1098,7 @@ to avoid breaking Sass, a popular preprocessor.
 </div>
 
 However, if avoiding breaking the third party tool would lead to
-a *significant* negative impact on of the feature's usability,
+a *significant* negative impact on the feature's usability,
 that is rarely an acceptable tradeoff,
 unless it causes significant breakage of live websites.
 
@@ -1270,7 +1270,7 @@ https://github.com/w3ctag/design-principles/issues/213
 
 <h3 id="avoid-html-parser-blocking">Do not pause the HTML parser</h3>
 
-Ensure that your design does not require HTML parser to pause to handle external resources.
+Ensure that your design does not require the HTML parser to pause to handle external resources.
 
 As a page parses,
 the browser discovers assets that the page needs,
@@ -1290,7 +1290,7 @@ Due to the performance issues above, new features must not do this.
 <h3 id="avoid-render-blocking">Avoid features that block rendering</h3>
 
 Features that require resource loading or other operations before rendering the page,
-often result in blank page (or the previous page). The result is a poor user experience.
+often result in a blank page (or the previous page). The result is a poor user experience.
 
 Consider adding such features only in cases when the overall user experience is improved.
 A canonical example of this is blocking rendering in order to download and process a stylesheet.
@@ -1359,7 +1359,7 @@ for any value of the attributes.
 
 <div class=example>
 The <{textarea}> element and an <{input}> element with a <{input/type}> of `"text"`
-could have used the same element as the differences between these is not material.
+could have used the same element as the differences between these are not material.
 </div>
 
 Potential counterexamples include overspecialization
@@ -1420,7 +1420,7 @@ If setting the property on a descendant element is a separate effect
 that adds to setting it on an ancestor,
 then the property should probably **not** be inherited.
 
-A specification of an non-inherited property requiring that the handling of an element
+A specification of a non-inherited property requiring that the handling of an element
 look at the value of that property on its ancestors (which may also be slow)
 is a "code smell" that suggests that the property likely should have been inherited.
 A specification of an inherited property requiring that the handling of an element
@@ -1776,7 +1776,7 @@ Add serializers to transform instances of an interface into a form that is expec
 A `.toJSON()` method allows an instance of an interface to produce a useful JSON serialization.
 A `.toBlob()` method can be used to extract a binary representation of an interface.
 
-This makes object natural to use with APIs.
+This makes objects natural to use with APIs.
 For example, [`GeolocationPosition`](https://www.w3.org/TR/geolocation/#dom-geolocationposition)
 provides a `toJSON()` method:
 
@@ -1811,7 +1811,7 @@ by defining non-constructable interfaces as attributes.
 
 A common example are all the attributes attaches to the `navigator` object.
 The `navigator` object has an interface definition ([`Navigator`](https://html.spec.whatwg.org/#navigator)),
-which itself contains other attributes that gives access to further functionality
+which itself contains other attributes that give access to further functionality
 through interface instances.
 
 For example:
@@ -1949,9 +1949,9 @@ IDL attributes that describe object properties or getters produce information ab
 
 - If the underlying object has not changed,
     getters should return
-    the same object each time it is called.
+    the same object each time they are called.
     This means `obj.property === obj.property` must always hold.
-    Returning a new value from an getter
+    Returning a new value from a getter
     each time is not allowed.
     If this does not hold, the getter should be a method.
 
@@ -2141,7 +2141,7 @@ By default, [[!WEBIDL]] interfaces generate "non-constructible" classes:
 trying to create instances of them using `new X()` will throw a {{TypeError}}.
 To make them constructible,
 you can add appropriate [[WEBIDL#idl-constructors|constructor operations]] to your interface,
-and defining the algorithm for creating new instances of your class.
+and define the algorithm for creating new instances of your class.
 
 This allows JavaScript developers
 to create instances of the class
@@ -3026,7 +3026,7 @@ you can specify those in your algorithm.
 The <a href="https://webidl.spec.whatwg.org/#es-integer-types">WEBIDL rules</a>
 for converting a JavaScript number to a number with fewer bits,
 such as an {{octet}} (8 bits, in the range [0, 255]),
-involves taking the modulo of the JavaScript number.
+involve taking the modulo of the JavaScript number.
 For example, to convert a JavaScript number value of 300
 to an {{octet}},
 the bindings will first compute 300 modulo 255,
@@ -3271,7 +3271,7 @@ Such an API:
 - doesn't expose any fingerprinting data about the user's environment by default, and
 - only exposes information about one device at a time.
 
-When designing API which allows users to select a device,
+When designing an API which allows users to select a device,
 it may be necessary to also expose
 the fact that there are devices available to be picked.
 This does expose one bit of fingerprinting data about the user's environment
@@ -3419,7 +3419,7 @@ there could limit the ability for users to run their code in a non-blocking mann
 Certain challenges can exist when trying to expose a feature to dedicated workers,
 especially if the feature requires user input by asking for permission,
 or showing a picker or selector.
-Even though this might discourage spec authors to support dedicated workers,
+Even though this might discourage spec authors from supporting dedicated workers,
 we still recommend designing the feature with dedicated worker support in mind,
 in order to not add assumptions that will later make it unnecessarily hard to expose
 these APIs to dedicated workers.
@@ -3535,7 +3535,7 @@ expected to ingest. Use a strictly validated standardized MIME type for new form
 New formats containing text should only support UTF-8 encoded text.
 
 While legacy media formats do not always have strict enforcement for MIME types (and
-sometimes rely on peeking at headers, to workaround this), this is mostly for legacy
+sometimes rely on peeking at headers, to work around this), this is mostly for legacy
 compatibility reasons and should not be expected or implemented for new formats.
 
 It is expected that spec authors also integrate the new format to existing APIs, so that
@@ -3657,7 +3657,7 @@ When adding or extending features that involve a parser or a serializer you shou
 serialization. The following are constituencies of serialization results that must be considered:
 
  - Users - because the result of serialization may be presented to the end user
- - Tools - which may rely on the output of serialization in a number of ways (for instance, to detect if the parser need to correct for errors in the input)
+ - Tools - which may rely on the output of serialization in a number of ways (for instance, to detect if the parser needs to correct for errors in the input)
  - Web APIs - because serializations may be passed into other APIs of the web platform
 
 Consider language specific expectations - for instance, in some languages, the presence or absence of whitespace may be significant.
@@ -3978,7 +3978,7 @@ to define how they work in web browsers.
 In an ideal world, [[RFC8288]] and [[MFREL inline]] would probably be a single registry,
 with [[html#linkTypes|HTML]] defining browser behavior.
 
-The idea of <{a/rel}> as list of externally-defined keywords
+The idea of <{a/rel}> as a list of externally-defined keywords
 dates to at least [[rfc1866 inline obsolete]], in 1995, which said
 
 <blockquote>
@@ -4125,7 +4125,7 @@ from the rest of the (shared) API surface.
 Groups sometimes choose to specify APIs
 knowing that
 some implementations
-are unwilling to implement it.
+are unwilling to implement them.
 Authors may use feature detection
 to only use APIs when they are available,
 and users may benefit where such features are supported and used.
@@ -4147,14 +4147,14 @@ A <dfn export>monkey patch</dfn> layers new functionality on top of an existing 
 <a href="https://en.wikipedia.org/wiki/Monkey_patch">Monkey patching</a> <strong>is generally considered bad practice and should be avoided</strong> for the reasons listed below; but is sometimes unavoidable
 (see our guidance <a href="#cant-avoid-monkey-patching">if you need to monkey patch</a>).
 
-An example of monkey patching would be: specification A defines an internal algorithm part of its capability, then specification B overrides or modifies said algorithm with functionality directly, not using publicly defined extension points.
+An example of monkey patching would be: specification A defines an internal algorithm as part of its capability, then specification B overrides or modifies said algorithm with functionality directly, not using publicly defined extension points.
 
 As such, monkey patching (wrongly!) presupposes that underlying functionality cannot, and will not, be changed. This can lead to several problems:
 
   * If the existing specification changes, the monkey patched text may no longer apply thus causing it to break or lead to confusion.
   * If several specifications monkey patch part of another spec, the order in which the patches are applied can lead to inconsistent behavior.
   * The existing specification authors may not be aware of the monkey patched text in your spec. This misses an opportunity to receive guidance on reaching consensus on a fix. Or worse, the behavior that is being patched is interrelated to some other issue or behavior, making the overall situation worse.
-  * An implementer doing code maintenance may read underlying specification and inadvertently revert the monkey patched behavior assuming it is a bug.
+  * An implementer doing code maintenance may read the underlying specification and inadvertently revert the monkey patched behavior assuming it is a bug.
 
 Wikipedia also describes some <a href="https://en.wikipedia.org/wiki/Monkey_patch#Pitfalls">additional pitfalls of monkey patching</a>.
 
@@ -4305,7 +4305,7 @@ when editing that document. [[URL]]
 </div>
 
 <h4 id="naming-web-consistency" class="no-num no-toc">Use Web consistent names</h4>
-When choosing a name for feature or API that has exposure in other technology stacks,
+When choosing a name for a feature or API that has exposure in other technology stacks,
 the preference should be towards the Web ecosystem naming convention rather than other
 communities.
 
@@ -4453,7 +4453,7 @@ design, the following rules have emerged:
 </table>
 
 <div class="non-normative">
-Note that in particular, when a HTML attribute is <a>reflected</a> as a property, the attribute
+Note that in particular, when an HTML attribute is <a>reflected</a> as a property, the attribute
 and property's casings won't necessarily match. For example, the HTML attribute
 <{img/ismap}> on <{img}> elements is <a>reflected</a> as the
 {{HTMLImageElement/isMap}} property on {{HTMLImageElement}}.
@@ -4478,7 +4478,7 @@ prefix the method name with `from`.
 
 Factory methods should be an exception, not the norm, and only used <a href="#constructors">for valid reasons</a>.
 An example of valid usage of a factory method is
-when an object is being created also requires association
+when an object being created also requires association
 with the parent object
 (e.g. `document.createXXX()`).
 
@@ -4491,7 +4491,7 @@ that a `Foo` object will be created using a `Bar` object.
 A common pattern is to name generic factory methods `create()` or `from()`.
 
 Avoid inventing other prefixes
-and using of legacy prefixes
+and using legacy prefixes
 unless there is a strong reason to do so.
 A reason to make an exception would be to maintain consistency with
 existing factory methods
