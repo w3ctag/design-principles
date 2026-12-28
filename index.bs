@@ -257,7 +257,7 @@ and how websites are constructed.
 It is preferable if respect for user intent
 is a natural outcome
 of following the simple, obvious, or default usage pattern for the API.
-This principle only asks that API designs encourage
+This principle only asks that API designs encourage authors
 to construct sites that respect user intent.
 </div>
 
@@ -1809,7 +1809,7 @@ As WebIDL interfaces can have attributes,
 it is possible to create "pseudo-namespaces"
 by defining non-constructable interfaces as attributes.
 
-A common example are all the attributes attaches to the `navigator` object.
+A common example is the set of attributes attached to the `navigator` object.
 The `navigator` object has an interface definition ([`Navigator`](https://html.spec.whatwg.org/#navigator)),
 which itself contains other attributes that gives access to further functionality
 through interface instances.
@@ -3277,8 +3277,8 @@ the fact that there are devices available to be picked.
 This does expose one bit of fingerprinting data about the user's environment
 to websites,
 so it isn't quite as safe as an API which doesn't have such a feature.
-Ensure that such an API ensures that it is possible to present sufficient information
-on user interfaces that users are able to [make good decisions](#user-decisions).
+Make sure such an API lets user interfaces present enough information
+for users to [make good decisions](#user-decisions).
 
 <div class=example>
 The {{RemotePlayback}} interface
