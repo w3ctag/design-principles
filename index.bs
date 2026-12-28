@@ -3011,7 +3011,7 @@ unless there is a specific reason not to:
      If a number outside this range is given,
      the generated bindings will throw a {{TypeError}}.
 
-JavaScript has only one numeric type, {{Number}}:
+Apart from {{BigInt}}, JavaScript has only one numeric type, {{Number}}:
 IEEE 754 double-precision floating point, including ±0, ±Infinity, and NaN.
 [[!WEBIDL]] numeric types represent
 rules for modifying any JavaScript number
