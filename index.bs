@@ -83,7 +83,7 @@ always put user needs above all.
 Similarly, when beginning to design an API,
 be sure to understand and document the user need that the API aims to address.
 
-[The internet is for end users](https://tools.ietf.org/html/rfc8890):
+[The internet is for end users](https://www.rfc-editor.org/rfc/rfc8890.html):
 any change made to the web platform has the potential to
 [affect vast numbers of people](https://www.w3.org/TR/ethical-web-principles/#allpeople),
 and may have a profound impact on any person's life. [[RFC8890]]
@@ -386,7 +386,7 @@ understand how websites are currently using it.
 
 Gaining a good understanding might require research,
 for example by adding metrics to a widely-used user agent
-or by [searching the HTTP Archive](https://har.fyi/guides/getting-started/).
+or by [searching the HTTP Archive](https://httparchive.org/docs/guides/getting-started).
 Breaking content harms users,
 and the benefit of a change has to
 significantly outweigh that harm to be worth doing
@@ -758,7 +758,7 @@ that's present only in secure contexts.
 
 <div class="example">
 One example of a feature that should be limited to secure contexts
-is [Geolocation](https://www.w3.org/TR/geolocation-API/),
+is [Geolocation](https://www.w3.org/TR/geolocation/),
 since it would be a risk to users' privacy to transmit their location in an insecure way.
 </div>
 
@@ -880,7 +880,7 @@ storage area changes made in the private browsing mode session
 should not be revealed to the other browsing session,
 and vice versa.
 (The [storage event](https://html.spec.whatwg.org/multipage/indices.html#event-storage) should not be fired
-at the other session's [window object](https://html.spec.whatwg.org/multipage/window-object.html#window).)
+at the other session's [window object](https://html.spec.whatwg.org/multipage/nav-history-apis.html#window).)
 </div>
 
 See also:
@@ -2911,7 +2911,7 @@ observer.observe(ad);
 </pre>
 
     (Example code adapted from
-    <a href="https://github.com/w3c/IntersectionObserver/blob/master/explainer.md">the `IntersectionObserver` explainer</a>.)
+    <a href="https://github.com/w3c/IntersectionObserver/blob/main/explainer.md">the `IntersectionObserver` explainer</a>.)
 </div>
 
 To use the Observer pattern, you need to define:
