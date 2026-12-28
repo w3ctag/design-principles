@@ -18,7 +18,7 @@ Former Editor: Travis Leithead, Microsoft, travil@microsoft.com
 Abstract: This document contains a set of design principles to be used when designing web platform technologies. These principles have been collected during the Technical Architecture Group's discussions in <a href="https://github.com/w3ctag/design-reviews/">reviewing</a> developing specifications, and build upon the Ethical Web Principles [[ethical-web-principles]]. We encourage specification designers to read this document and use it as a resource when making design decisions.
 Default Biblio Status: current
 Markup Shorthands: markdown on
-Boilerplate: feedback-header off
+Boilerplate: feedback-header off, property-index off
 !By: <a href="https://www.w3.org/2001/tag/">Members of the TAG</a>, past and present
 !Participate: <a href="https://github.com/w3ctag/design-principles">GitHub w3ctag/design-principles</a> (<a href="https://github.com/w3ctag/design-principles/issues/new">file an issue</a>; <a href="https://github.com/w3ctag/design-principles/issues?state=open">open issues</a>)
 Required IDs: using-http
@@ -4202,7 +4202,7 @@ Sometimes monkey patching is unavoidable (e.g., early in the design phase of a n
 
     Modify the definition of <a spec="css-fonts-4" property>font-size-adjust</a> as follows:
 
-    <pre class="propdef">
+    <pre class="propdef" noexport>
     Name: font-size-adjust
     Value: none | <ins>[ ex-height | cap-height | ch-width | ic-width | ic-height ]? [ from-font |</ins> <<number>> <ins>]</ins>
     Initial: none
