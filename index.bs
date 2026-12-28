@@ -28,7 +28,8 @@ Link Defaults: html (dfn) queue a task/in parallel/reflect
 <pre class="link-defaults">
 spec:css-cascade-5; type:dfn; text:inherit
 spec:html; type:event; for:Window; text:load
-spec:html; type:event; text:resize
+spec:cssom-view-1; type:event; for:Window; text:resize
+spec:html; type:dfn; text:task queue
 spec:payment-request; type:attribute; for:PaymentRequest; text:[[state]]
 spec:remote-playback; type:dfn; text: remote playback device
 spec:webidl
@@ -83,7 +84,7 @@ always put user needs above all.
 Similarly, when beginning to design an API,
 be sure to understand and document the user need that the API aims to address.
 
-[The internet is for end users](https://tools.ietf.org/html/rfc8890):
+[The internet is for end users](https://www.rfc-editor.org/rfc/rfc8890.html):
 any change made to the web platform has the potential to
 [affect vast numbers of people](https://www.w3.org/TR/ethical-web-principles/#allpeople),
 and may have a profound impact on any person's life. [[RFC8890]]
@@ -103,8 +104,8 @@ and theoretical concerns reflect underlying needs of all of these groups.
 
 See also:
 
-* [The web should not cause harm to society](https://www.w3.org/TR/ethical-web-principles/#noharm)
-* [The web must enhance individuals' control and power](https://www.w3.org/TR/ethical-web-principles/#control)
+* [The web does not cause harm to society](https://www.w3.org/TR/ethical-web-principles/#noharm)
+* [The web enhances individuals' control and power](https://www.w3.org/TR/ethical-web-principles/#control)
 * [[RFC8890]]
 
 <h3 id="safe-to-browse">It should be safe to visit a web page</h3>
@@ -276,7 +277,7 @@ pressure users to grant consent.
 
 See also:
 
-* [The web is secure, and respects people's privacy](https://www.w3.org/TR/ethical-web-principles/#privacy)
+* [The web is secure and respects people's privacy](https://www.w3.org/TR/ethical-web-principles/#privacy)
 * [Consent Principles](https://www.w3.org/TR/privacy-principles/#consent-principles)
 * [Permissions](https://www.w3.org/TR/permissions/)
 
@@ -386,7 +387,7 @@ understand how websites are currently using it.
 
 Gaining a good understanding might require research,
 for example by adding metrics to a widely-used user agent
-or by [searching the HTTP Archive](https://har.fyi/guides/getting-started/).
+or by [searching the HTTP Archive](https://httparchive.org/docs/guides/getting-started).
 Breaking content harms users,
 and the benefit of a change has to
 significantly outweigh that harm to be worth doing
@@ -758,7 +759,7 @@ that's present only in secure contexts.
 
 <div class="example">
 One example of a feature that should be limited to secure contexts
-is [Geolocation](https://www.w3.org/TR/geolocation-API/),
+is [Geolocation](https://www.w3.org/TR/geolocation/),
 since it would be a risk to users' privacy to transmit their location in an insecure way.
 </div>
 
@@ -842,7 +843,7 @@ without revealing that private browsing mode is engaged.
 
 See also:
 
-* [Security and privacy are essential](https://www.w3.org/TR/ethical-web-principles/#privacy)
+* [The web is secure and respects people's privacy](https://www.w3.org/TR/ethical-web-principles/#privacy)
 * [What data does this specification expose to an origin?](https://www.w3.org/TR/security-privacy-questionnaire/#underlying-platform-data)
 * [[#private-browsing-mode]]
 
@@ -880,7 +881,7 @@ storage area changes made in the private browsing mode session
 should not be revealed to the other browsing session,
 and vice versa.
 (The [storage event](https://html.spec.whatwg.org/multipage/indices.html#event-storage) should not be fired
-at the other session's [window object](https://html.spec.whatwg.org/multipage/window-object.html#window).)
+at the other session's [window object](https://html.spec.whatwg.org/multipage/nav-history-apis.html#window).)
 </div>
 
 See also:
@@ -927,8 +928,8 @@ which don't reveal the use of assistive technology.
 
 See also:
 
-* [Web Technology Accessibility Guidelines](https://w3c.github.io/apa/fast/)
-* [Security and privacy are essential](https://www.w3.org/TR/ethical-web-principles/#privacy)
+* [Framework for Accessible Specification of Technologies (FAST)](https://w3c.github.io/fast/)
+* [The web is secure and respects people's privacy](https://www.w3.org/TR/ethical-web-principles/#privacy)
 * [What data does this specification expose to an origin?](https://www.w3.org/TR/security-privacy-questionnaire/#underlying-platform-data)
 
 <h3 id="require-user-activation">Require user activation for powerful APIs</h3>
@@ -2821,7 +2822,7 @@ are all examples of an Observer pattern.
 
 <div class="example">
 {{MutationObserver}} replaced the deprecated
-<a href="https://www.w3.org/TR/DOM-Level-3-Events/#legacy-mutationevent-events">DOM Mutation Events</a>
+<a href="https://www.w3.org/TR/2024/WD-uievents-20240906/#legacy-mutationevent-events">DOM Mutation Events</a>
 after developers [noticed](https://lists.w3.org/Archives/Public/public-webapps/2011JulSep/0779.html)
 that DOM Mutation Events
 * fire too often
@@ -2911,7 +2912,7 @@ observer.observe(ad);
 </pre>
 
     (Example code adapted from
-    <a href="https://github.com/w3c/IntersectionObserver/blob/master/explainer.md">the `IntersectionObserver` explainer</a>.)
+    <a href="https://github.com/w3c/IntersectionObserver/blob/main/explainer.md">the `IntersectionObserver` explainer</a>.)
 </div>
 
 To use the Observer pattern, you need to define:
@@ -4520,7 +4521,7 @@ Some useful advice on how to write specifications is available elsewhere:
     Specification Guidelines</a> (W3C QA Working Group, 2005)
   * [[PRIVACY-PRINCIPLES inline]]
   * <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Self-Review Questionnaire: Security and Privacy</a>
-  * <a href="https://w3c.github.io/apa/fast/">Web Technology Accessibility Guidelines</a>
+  * <a href="https://w3c.github.io/fast/">Framework for Accessible Specification of Technologies (FAST)</a>
   * <a href="https://w3c.github.io/bp-i18n-specdev/">Internationalization Best Practices for Spec Developers</a> <!-- also at https://www.w3.org/TR/international-specs/ -->
 
 
