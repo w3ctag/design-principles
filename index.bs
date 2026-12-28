@@ -927,7 +927,7 @@ which don't reveal the use of assistive technology.
 
 See also:
 
-* [Web Technology Accessibility Guidelines](https://w3c.github.io/apa/fast/)
+* [Framework for Accessible Specification of Technologies (FAST)](https://w3c.github.io/fast/)
 * [Security and privacy are essential](https://www.w3.org/TR/ethical-web-principles/#privacy)
 * [What data does this specification expose to an origin?](https://www.w3.org/TR/security-privacy-questionnaire/#underlying-platform-data)
 
@@ -2821,7 +2821,7 @@ are all examples of an Observer pattern.
 
 <div class="example">
 {{MutationObserver}} replaced the deprecated
-<a href="https://www.w3.org/TR/DOM-Level-3-Events/#legacy-mutationevent-events">DOM Mutation Events</a>
+<a href="https://www.w3.org/TR/2024/WD-uievents-20240906/#legacy-mutationevent-events">DOM Mutation Events</a>
 after developers [noticed](https://lists.w3.org/Archives/Public/public-webapps/2011JulSep/0779.html)
 that DOM Mutation Events
 * fire too often
@@ -4520,7 +4520,7 @@ Some useful advice on how to write specifications is available elsewhere:
     Specification Guidelines</a> (W3C QA Working Group, 2005)
   * [[PRIVACY-PRINCIPLES inline]]
   * <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Self-Review Questionnaire: Security and Privacy</a>
-  * <a href="https://w3c.github.io/apa/fast/">Web Technology Accessibility Guidelines</a>
+  * <a href="https://w3c.github.io/fast/">Framework for Accessible Specification of Technologies (FAST)</a>
   * <a href="https://w3c.github.io/bp-i18n-specdev/">Internationalization Best Practices for Spec Developers</a> <!-- also at https://www.w3.org/TR/international-specs/ -->
 
 
