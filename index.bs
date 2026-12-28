@@ -4419,7 +4419,7 @@ design, the following rules have emerged:
         <th>Repeated initialisms in APIs</th>
         <td>Follow the same rule</td>
         <td>{{HTMLHRElement}}<br>
-            {{RTCDTMFSender}}<br>
+            {{RTCDTMFSender}}</td>
     </tr>
     <tr>
         <th>The abbreviation of "identity"/"identifier"</th>
