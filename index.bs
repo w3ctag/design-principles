@@ -104,8 +104,8 @@ and theoretical concerns reflect underlying needs of all of these groups.
 
 See also:
 
-* [The web should not cause harm to society](https://www.w3.org/TR/ethical-web-principles/#noharm)
-* [The web must enhance individuals' control and power](https://www.w3.org/TR/ethical-web-principles/#control)
+* [The web does not cause harm to society](https://www.w3.org/TR/ethical-web-principles/#noharm)
+* [The web enhances individuals' control and power](https://www.w3.org/TR/ethical-web-principles/#control)
 * [[RFC8890]]
 
 <h3 id="safe-to-browse">It should be safe to visit a web page</h3>
@@ -277,7 +277,7 @@ pressure users to grant consent.
 
 See also:
 
-* [The web is secure, and respects people's privacy](https://www.w3.org/TR/ethical-web-principles/#privacy)
+* [The web is secure and respects people's privacy](https://www.w3.org/TR/ethical-web-principles/#privacy)
 * [Consent Principles](https://www.w3.org/TR/privacy-principles/#consent-principles)
 * [Permissions](https://www.w3.org/TR/permissions/)
 
@@ -843,7 +843,7 @@ without revealing that private browsing mode is engaged.
 
 See also:
 
-* [Security and privacy are essential](https://www.w3.org/TR/ethical-web-principles/#privacy)
+* [The web is secure and respects people's privacy](https://www.w3.org/TR/ethical-web-principles/#privacy)
 * [What data does this specification expose to an origin?](https://www.w3.org/TR/security-privacy-questionnaire/#underlying-platform-data)
 * [[#private-browsing-mode]]
 
@@ -929,7 +929,7 @@ which don't reveal the use of assistive technology.
 See also:
 
 * [Framework for Accessible Specification of Technologies (FAST)](https://w3c.github.io/fast/)
-* [Security and privacy are essential](https://www.w3.org/TR/ethical-web-principles/#privacy)
+* [The web is secure and respects people's privacy](https://www.w3.org/TR/ethical-web-principles/#privacy)
 * [What data does this specification expose to an origin?](https://www.w3.org/TR/security-privacy-questionnaire/#underlying-platform-data)
 
 <h3 id="require-user-activation">Require user activation for powerful APIs</h3>
