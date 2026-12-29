@@ -1075,7 +1075,7 @@ web sites, necessitating the feature's syntax to be redesigned to avoid clashes.
 <div class="example">
     <code>Array.prototype.contains()</code> had to be renamed to
     <code>Array.prototype.includes()</code> to avoid clashes with
-    the identically named but incompatible method from PrototypeJS,
+    the identically named but incompatible method from MooTools,
     a library that was in use in millions of websites.
 </div>
 
