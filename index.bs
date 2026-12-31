@@ -1809,9 +1809,9 @@ As WebIDL interfaces can have attributes,
 it is possible to create "pseudo-namespaces"
 by defining non-constructable interfaces as attributes.
 
-A common example are all the attributes attaches to the `navigator` object.
+A common example is the set of attributes attached to the `navigator` object.
 The `navigator` object has an interface definition ([`Navigator`](https://html.spec.whatwg.org/#navigator)),
-which itself contains other attributes that gives access to further functionality
+which itself contains other attributes that give access to further functionality
 through interface instances.
 
 For example:
