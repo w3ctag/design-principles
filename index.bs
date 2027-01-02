@@ -1776,7 +1776,7 @@ Add serializers to transform instances of an interface into a form that is expec
 A `.toJSON()` method allows an instance of an interface to produce a useful JSON serialization.
 A `.toBlob()` method can be used to extract a binary representation of an interface.
 
-This makes object natural to use with APIs.
+This makes objects natural to use with APIs.
 For example, [`GeolocationPosition`](https://www.w3.org/TR/geolocation/#dom-geolocationposition)
 provides a `toJSON()` method:
 
